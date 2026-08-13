@@ -1,3 +1,5 @@
+eval "$(/usr/local/bin/mise activate bash)"
+
 alias dc='docker compose'
 alias n='nnn -de'
 alias ipy=ipython

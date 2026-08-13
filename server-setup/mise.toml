@@ -151,9 +151,6 @@ port = 443
 protocol = "tcp"
 action = "allow"
 
-[bootstrap.mise_shell_activate]
-bashrc = "activate"
-
 [dotfiles]
 "~/.bashrc/server-setup" = { source = "dotfiles/bashrc", template = "tera" }
 "~/.config/.ripgreprc" = { source = "dotfiles/ripgreprc", mode = "copy" }
