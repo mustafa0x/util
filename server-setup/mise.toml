@@ -39,6 +39,7 @@ create_home = true
 [bootstrap.hooks.pre-packages]
 run = '''
 set -eu
+if sudo passwd -S web | grep -q ' NP '; then sudo usermod -p '*' web; fi
 sudo install -d -o web -g web -m 0700 /home/web/.ssh
 sudo test -f /root/.ssh/authorized_keys
 sudo install -o web -g web -m 0600 /root/.ssh/authorized_keys /home/web/.ssh/authorized_keys
